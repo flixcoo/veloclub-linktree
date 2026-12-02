@@ -12,18 +12,33 @@ export const SOUNDCLOUD_EMBED_LINK: string =
 
 export const TREE_LINKS: TreeLink[] = [
     {
-        content: '04.01. Groovestation, Dresden - Handreicher Newcomer',
-        title: "Hier kannst du unseren neuen Song 'L'AMOUR' hören",
-        url: 'https://landstreicher-konzerte.de/konzerte/handreicher-indie-dd-27',
-        image: 'images/links/handreicher.webp',
-        expireAt: new Date('2027-01-05T00:00:00'),
+        content: 'Unsere neue Single "Winter"',
+        title: 'Hier kannst du unsere neue Single "Winter" hören',
+        url: '',
+        image: 'images/links/winter.webp',
+        publishAt: new Date('2026-12-18T00:00:00.000Z'),
     },
     {
-        content: "L'AMOUR hier hören",
-        title: "Hier kannst du unseren neuen Song 'L'AMOUR' hören",
-        url: 'https://push.fm/fl/lamour',
-        image: 'images/links/release.webp',
-        publishAt: new Date('2026-09-04T00:00:00'),
+        content: '18.12. "Winter" -  Hier presaven',
+        title: 'Hier kannst du unsere neue Single "Winter" presaven',
+        url: '',
+        image: 'images/links/winter.webp',
+        publishAt: new Date('2026-12-07T00:00:00.000Z'),
+        expireAt: new Date('2026-12-18T00:00:00Z'),
+    },
+    {
+        content: "22.12. Oldenbloc, Oldenburg - Akustikkonzert",
+        title: "Hier gehts zu findest zu Infos zu unserem Akustikkonzert am 22.12. im Oldenbloc",
+        url: 'https://instagram.com/oldenbloc/',
+        image: 'images/links/oldenbloc.webp',
+        expireAt: new Date('2026-12-23T00:00:00Z'),
+    },
+    {
+        content: '04.01. Groovestation, Dresden - Handreicher Newcomer',
+        title: "Hier gehts zu den Tickets für unser Konzert am 04.01. in Dresden bei der Handreicher Newcomer-Reihe",
+        url: 'https://landstreicher-konzerte.de/konzerte/handreicher-indie-dd-27/',
+        image: 'images/links/handreicher.webp',
+        expireAt: new Date('2027-01-05T00:00:00Z'),
     },
     {
         content: ' Véloclub - ich brauch dich nicht // MITTINDRIN Live Sessions ',
