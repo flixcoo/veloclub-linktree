@@ -27,15 +27,15 @@ export const TREE_LINKS: TreeLink[] = [
         expireAt: new Date('2026-12-18T00:00:00Z'),
     },
     {
-        content: "22.12. Oldenbloc, Oldenburg - Akustikkonzert",
-        title: "Hier gehts zu findest zu Infos zu unserem Akustikkonzert am 22.12. im Oldenbloc",
+        content: '22.12. Oldenbloc, Oldenburg - Akustikkonzert',
+        title: 'Hier gehts zu findest zu Infos zu unserem Akustikkonzert am 22.12. im Oldenbloc',
         url: 'https://instagram.com/oldenbloc/',
         image: 'images/links/oldenbloc.webp',
         expireAt: new Date('2026-12-23T00:00:00Z'),
     },
     {
         content: '04.01. Groovestation, Dresden - Handreicher Newcomer',
-        title: "Hier gehts zu den Tickets für unser Konzert am 04.01. in Dresden bei der Handreicher Newcomer-Reihe",
+        title: 'Hier gehts zu den Tickets für unser Konzert am 04.01. in Dresden bei der Handreicher Newcomer-Reihe',
         url: 'https://landstreicher-konzerte.de/konzerte/handreicher-indie-dd-27/',
         image: 'images/links/handreicher.webp',
         expireAt: new Date('2027-01-05T00:00:00Z'),
