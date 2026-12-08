@@ -22,7 +22,7 @@ export function LinktreeContent() {
                             }
                             style={{animationDuration: `${animationDurationMs}ms`}}
                         >
-                            <img className={'size-11 rounded-sm'} src={link.image} alt={link.content}/>
+                            <img className={'size-11 rounded-sm'} src={link.image} alt={link.content} />
                             {link.content}
                         </div>
                     </a>
@@ -37,7 +37,7 @@ export function LinktreeContent() {
                         'link-intro flex w-full cursor-pointer flex-row items-center justify-start gap-3 rounded-sm bg-white p-2 text-sm shadow-md transition-all duration-300 ease-in-out hover:scale-95'
                     }
                     style={{animationDuration: `${300 + TREE_LINKS.length * 125}ms`}}
-                    title={"Schreibe uns hier für Booking-Anfragen"}
+                    title={'Schreibe uns hier für Booking-Anfragen'}
                 >
                     <div className={'pr-1 text-4xl'}>🎫</div>
                     <span>Booking</span>
@@ -48,7 +48,7 @@ export function LinktreeContent() {
                         'link-intro flex w-full cursor-pointer flex-row items-center justify-start gap-3 rounded-sm bg-white p-2 text-sm shadow-md transition-all duration-300 ease-in-out hover:scale-95'
                     }
                     style={{animationDuration: `${300 + TREE_LINKS.length * 125}ms`}}
-                    title={"Schreibe uns hier für generelle Anfragen"}
+                    title={'Schreibe uns hier für generelle Anfragen'}
                 >
                     <div className={'pr-1 text-4xl'}>📧</div>
                     <span>Kontakt</span>
