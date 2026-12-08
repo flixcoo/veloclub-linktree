@@ -16,16 +16,17 @@ export const TREE_LINKS: TreeLink[] = [
         title: 'Hier kannst du unsere neue Single "Winter" hören',
         url: '',
         image: 'images/links/winter.webp',
-        publishAt: new Date('2026-12-18T00:00:00.000Z'),
+        publishAt: new Date('2027-01-01T00:00:00.000Z'),
     },
+    /*
     {
         content: '18.12. "Winter" -  Hier presaven',
         title: 'Hier kannst du unsere neue Single "Winter" presaven',
         url: '',
         image: 'images/links/winter.webp',
-        publishAt: new Date('2026-12-07T00:00:00.000Z'),
-        expireAt: new Date('2026-12-18T00:00:00Z'),
+        expireAt: new Date('2027-01-01T00:00:00.000Z'),
     },
+    */
     {
         content: "22.12. Oldenbloc, Oldenburg - Akustikkonzert",
         title: "Hier gehts zu findest zu Infos zu unserem Akustikkonzert am 22.12. im Oldenbloc",
